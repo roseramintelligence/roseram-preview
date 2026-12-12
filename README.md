@@ -7,6 +7,12 @@
 
 > If this project is useful to you, consider starring it, sharing feedback, or contributing through a pull request.
 
+## Agentic coding and code review
+
+[Roseram](https://roseram.com/) is a browser-based coding workspace for working with existing repositories. Start with a failing check, ask for a proposed fix, inspect the changes and verify the result before merging. Review coverage depends on the files and runtime available.
+
+[Run the pagination repair exercise](https://github.com/roseramintelligence/roseram-preview/blob/main/docs/code-repair-exercise.md) · [Audit a project](https://roseram.com/workspace-diagnostics) · [Compare coding tools](https://roseram.com/ai-tools) · [Check pricing and usage](https://roseram.com/plans)
+
 ## About this project
 
 A colorful, dependency-free product showcase with an interactive workspace, business and model-selection demo, plus a searchable map of the public Roseram ecosystem. This is an illustrative preview, **not** the production roseram.com application or its backend.
