@@ -13,6 +13,10 @@
 
 [Run the pagination repair exercise](https://github.com/roseramintelligence/roseram-preview/blob/main/docs/code-repair-exercise.md) · [Audit a project](https://roseram.com/workspace-diagnostics) · [Compare coding tools](https://roseram.com/ai-tools) · [Check pricing and usage](https://roseram.com/plans)
 
+## Which review workflow fits your project?
+
+Compare coding agents using a real issue. Check source-level SEO findings against the live site before changing indexing settings. [See the coding agent and technical SEO review checklist](https://github.com/roseramintelligence/roseram-preview/blob/main/docs/agentic-coding-and-seo-audits.md).
+
 ## About this project
 
 A colorful, dependency-free product showcase with an interactive workspace, business and model-selection demo, plus a searchable map of the public Roseram ecosystem. This is an illustrative preview, **not** the production roseram.com application or its backend.
